@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.25.0",
+    "date": "2026-12-03",
+    "notes": [
+      {
+        "text": "Implemented new Contact Availability engine.",
+        "flag": "FLEX-6013"
+      },
+      "Adjusted the History audit trail on Contact Lists to log when contacts are assigned, unassigned, or reassigned on labor lines, including changes made from the StaffingPlus assignment dashboard.",
+      "Adjusted History audit trail on financial documents to exclude financial information adjustments for users who do not have financial permissions.",
+      "Adjusted History audit trail on elements to display which user triggered the workflow action for the event instead of “System User.”",
+      "Adjusted QBO export functionality to be quicker and have better overall performance."
+    ]
+  },
+  {
     "version": "1.24.2",
     "date": "2026-11-19",
     "notes": [
