@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.25.1",
+    "date": "2026-12-03",
+    "notes": [
+      "Fixed an issue where filtering Project Lists by an Option List custom field missed matches for the displayed option name.",
+      "Fixed an issue where Custom Reports failed when using relative date defaults such as NOW, BOM, or EOM."
+    ]
+  },
+  {
     "version": "1.25.0",
     "date": "2026-12-03",
     "notes": [
