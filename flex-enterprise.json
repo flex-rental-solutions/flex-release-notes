@@ -13,7 +13,7 @@
       "Fixed an issue with QBO 500 error, and updated verbiage to be more actionable.",
       "Fixed an issue with QBO duplicate name error when customers in QuickBooks are marked as inactive.",
       "Fixed an issue where pinning 'Details' tab sometimes caused Availability column not to load right away.",
-      "Fixed an issue that caused Inventory Group Availability to display data a day early.",
+      "Fixed an issue that caused Inventory Group Availability to display data a day early."
     ]
   },
   {
