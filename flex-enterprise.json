@@ -3,7 +3,7 @@
     "version": "1.26.0",
     "date": "2026-12-17",
     "notes": [
-      "Added ability to (<a href=\"https://helpcenter.flexrentalsolutions.com/hc/en-us/articles/44533323483287-Event-Folder-Invoicing/\" target=\"_blank\" rel=\"noopener noreferrer\">invoice from an event folder;</a> Only) enabled Send to Client and PayEngine send and generate payment links.",
+      "Added ability to (<a href=\"https://helpcenter.flexrentalsolutions.com/hc/en-us/articles/44533323483287-Event-Folder-Invoicing/\" target=\"_blank\" rel=\"noopener noreferrer\">invoice from an event folder;</a>) enabled Send to Client and PayEngine send and generate payment links.",
       "Added ability for users to adjust the order of columns on grids, utilizing grip icon that will display when hovering over column headers.",
       "Added additional fields in QBO export, including Location → QB Location, and Department → Class, as well as Responsible Person/Account Manager and Element # → custom fields if created in QuickBooks, matching on name.",
       "Adjusted received payments on an element to automatically include the Payment Method/Type if payment came from PayEngine.",
