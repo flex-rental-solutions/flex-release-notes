@@ -1,4 +1,11 @@
 [
+   {
+    "version": "1.26.0",
+    "date": "2026-12-17",
+    "notes": [
+      "Added ability for users to adjust the order of columns on grids, utilizing grip icon that will display when hovering over column headers."
+    ]
+  },
   {
     "version": "1.25.0",
     "date": "2026-12-03",
