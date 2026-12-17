@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.26.1",
+    "date": "2026-12-18",
+    "notes": [
+      "Fixed an issue that caused Document Export Workflow Jobs to succeed when the export to QuickBooks failed.",
+      "Fixed an issue that caused unexpected price/cost calculations when the Pricing Model had only tiered price or only tiered cost.",
+      "Fixed an issue that caused various logistics fields to have incorrect values during line or element copying."
+    ]
+  },
+  {
     "version": "1.26.0",
     "date": "2026-12-17",
     "notes": [
